@@ -1,0 +1,13 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    background: #111;
+    height: 100%;
+}
+#dotCanvas {
+    display: block;
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    max-width: 100%;
+}
